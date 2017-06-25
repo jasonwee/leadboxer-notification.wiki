@@ -8,4 +8,4 @@ how to branch
   git push -u origin LEAD-4515
 * if you have development and later push again
   git push 
-* create a merge request in github
+* create a merge request in github, you should see `Compare & pull request`
