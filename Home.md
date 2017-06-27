@@ -9,3 +9,5 @@ how to branch
 * if you have development and later push again
   git push 
 * create a merge request in github, you should see `Compare & pull request` or go to `branches` click on `New pull request`
+* assign reviewer to someone in this project.
+* wait for the reviewer to merge your code.
